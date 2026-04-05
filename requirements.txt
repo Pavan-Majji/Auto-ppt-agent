@@ -1,0 +1,37 @@
+# Auto-PPT Agent — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core PPTX generation ──────────────────────────────────────────────────────
+python-pptx>=0.6.21        # PPTX file creation
+
+# ── LLM Providers (HuggingFace & Ollama - PRIMARY) ────────────────────────────
+# HuggingFace - Required
+# Ollama - Local inference engine (run locally)
+
+# ── Alternative LLM Providers (uncomment to use) ────────────────────────────
+# anthropic>=0.25.0           # Uncomment: Anthropic Claude API
+# openai>=1.12.0              # Uncomment: OpenAI API
+# google-generativeai>=0.3.0  # Uncomment: Google Gemini API
+
+# ── HTTP / Search ─────────────────────────────────────────────────────────────
+requests>=2.31.0            # HTTP requests for APIs
+duckduckgo-search>=4.1.0    # DuckDuckGo search (no API key needed)
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0        # Load .env file
+lxml>=4.9.0                 # XML processing (used by python-pptx)
+
+# ── Streamlit UI ──────────────────────────────────────────────────────────────
+streamlit>=1.30.0           # Web UI for Streamlit interface
+
+# ── FastAPI Backend ──────────────────────────────────────────────────────────
+fastapi>=0.104.0            # REST API framework
+uvicorn>=0.24.0             # ASGI server
+pydantic>=2.0.0             # Data validation
+
+# ── Optional: Better terminal output ──────────────────────────────────────────
+# rich>=13.0.0              # Pretty terminal output (optional)
+# colorama>=0.4.6           # Windows colour support (optional)
+
+# ── Optional: Image support ──────────────────────────────────────────────────
+Pillow>=10.0.0              # Image processing (for AI image generation)
